@@ -1,0 +1,15 @@
+:root { --accent: #ff4f9a; }
+.studio { display: grid; grid-template-columns: minmax(0, 1fr) 19rem; gap: 2rem; align-items: start; }
+.view { display: grid; place-items: center; min-height: 20rem; padding: 1rem; border-radius: 1rem; background: var(--ink); }
+.view canvas, .view video { display: block; max-width: 100%; max-height: 68vh; border-radius: .4rem; }
+.acts { display: grid; gap: .6rem; }
+fieldset { margin: .75rem 0 1rem; padding: 0; border: 0; } legend { margin-bottom: .4rem; padding: 0; font-weight: 650; }
+#shapes, #backs { display: flex; flex-wrap: wrap; gap: .5rem; }
+#shapes button { flex: 1; padding: 0 .4rem; }
+#backs button { width: 2.75rem; min-height: 2.75rem; padding: 0; border-radius: 50%; }
+#backs button:hover { opacity: .8; }
+button[aria-pressed=true] { outline: 3px solid var(--ink); outline-offset: 3px; }
+#shapes button[aria-pressed=true] { background: var(--ink); color: #fff; outline: 0; }
+input[type=range] { width: 100%; accent-color: var(--ink); height: 2rem; }
+@media (max-width: 860px) { .studio { grid-template-columns: minmax(0, 1fr); } .view { min-height: 0; } }
+#save { background: var(--accent); text-decoration: none; } #save:hover { background: var(--ink); }

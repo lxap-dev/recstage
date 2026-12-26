@@ -1,0 +1,27 @@
+{
+  "name": "recstage",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Record your screen with camera and microphone, or frame a screenshot. Finished look, no editing, all in your browser.",
+  "keywords": [
+    "screen-recorder",
+    "screenshot",
+    "screen-capture",
+    "webcam",
+    "mockup",
+    "demo-video",
+    "browser",
+    "privacy"
+  ],
+  "license": "MIT",
+  "author": "Lxap",
+  "homepage": "https://lxap-dev.github.io/recstage/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lxap-dev/recstage.git"
+  },
+  "type": "module",
+  "scripts": {
+    "test": "node --test"
+  }
+}

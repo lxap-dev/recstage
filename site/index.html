@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; base-uri 'none'; form-action 'none'; img-src 'self' blob:; media-src blob:; worker-src 'self'; connect-src 'none'">
+<title>recstage: Screen recordings and screenshots that look finished</title>
+<meta name="description" content="Record your screen with camera and microphone, or drop a screenshot. Get a framed video or picture. Runs in your browser.">
+<link rel="canonical" href="https://lxap-dev.github.io/recstage/">
+<meta property="og:title" content="recstage: Screen recordings and screenshots that look finished">
+<meta property="og:description" content="Record your screen with camera and microphone, or drop a screenshot. Get a framed video or picture. Runs in your browser.">
+<meta property="og:url" content="https://lxap-dev.github.io/recstage/">
+<meta property="og:image" content="https://lxap-dev.github.io/recstage/preview.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="icon.svg">
+<link rel="stylesheet" href="base.css">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="app.js"></script>
+</head>
+<body>
+<header><a class="brand" href="./">recstage</a><a href="https://github.com/lxap-dev/recstage">Code on GitHub</a></header>
+<main>
+<h1>Record your screen. Skip the editing.</h1>
+<p class="lead">Background, round corners and your camera are already in the recording. No account, no watermark, no upload.</p>
+<div class="studio"><div class="view"><canvas id="stage" width="1920" height="1080" role="img" aria-label="Preview"></canvas><video id="replay" controls playsinline hidden></video></div>
+<div class="side"><div class="acts"><button id="record" class="main">Record screen</button><label class="button">Use a screenshot<input class="file" id="shot" type="file" accept="image/*"></label><button id="stop" class="main" hidden>Stop</button><a class="button" id="save" hidden>Save</a><button id="again" hidden>New one</button></div>
+<p class="status" id="status" role="status"></p>
+<label class="check"><input type="checkbox" id="mic">Microphone</label><label class="check"><input type="checkbox" id="cam">Camera</label>
+<fieldset><legend>Shape</legend><div id="shapes"></div></fieldset><fieldset><legend>Background</legend><div id="backs"></div></fieldset>
+<label><span>Margin</span><input type="range" id="margin" min="0" max="0.2" step="0.01" value="0.07"></label></div></div>
+<noscript><p class="status bad">This tool needs JavaScript.</p></noscript>
+</main>
+<footer><p>Recording needs a computer with Chrome, Edge or Firefox. Screenshots work on phones too. You can also paste a screenshot with Ctrl+V.</p><p>Free and open source, made by <a href="https://github.com/lxap-dev">Lxap</a>.</p></footer>
+</body>
+</html>
