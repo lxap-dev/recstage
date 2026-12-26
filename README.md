@@ -2,6 +2,8 @@
 
 **Record your screen. Skip the editing.**
 
+▶ **[Watch the 35-second video](https://youtube.com/shorts/hGM9OJ7rx6E)**
+
 ![recstage framing a screenshot on a colored background](site/preview.png)
 
 **[Open recstage in your browser](https://lxap-dev.github.io/recstage/)**. No account, no watermark, no upload.
